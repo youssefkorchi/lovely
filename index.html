@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>رسالة حب</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;600;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg1: #ffefba;
+      --bg2: #ffd6e0;
+      --accent: #ff4d6d;
+      --card: rgba(255,255,255,0.85);
+      --glass: rgba(255,255,255,0.18);
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;
+      font-family: 'Cairo', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+      background: linear-gradient(135deg,var(--bg1),var(--bg2));
+      -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;
+      padding:2rem;
+    }
+    .card{
+      width:100%;max-width:720px;background:linear-gradient(180deg,rgba(255,255,255,0.9),var(--card));
+      border-radius:20px;box-shadow:0 12px 30px rgba(0,0,0,0.12);overflow:hidden;padding:40px;position:relative;
+      transform:translateY(0);animation:float 6s ease-in-out infinite;
+    }
+    @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+    h1{margin:0;font-size:2.2rem;color:var(--accent);letter-spacing:0.5px;text-align:center}
+    p.lead{margin-top:12px;margin-bottom:0;font-size:1.1rem;color:#333;line-height:1.8;text-align:center}
+    .heart{
+      width:120px;height:120px;border-radius:18px;background:linear-gradient(160deg,var(--accent),#ff8aa3);
+      display:flex;align-items:center;justify-content:center;box-shadow:0 8px 24px rgba(255,77,109,0.22);position:absolute;top:-40px;left:50%;transform:translateX(-50%);
+    }
+    .heart svg{width:64px;height:64px;filter:drop-shadow(0 6px 18px rgba(255,77,109,0.25));}
+    .message{
+      margin-top:100px;padding:26px;border-radius:14px;background:var(--glass);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);
+      color:#222;font-size:1.05rem;line-height:1.9;border:1px solid rgba(255,255,255,0.45);text-align:center
+    }
+    .meta{display:flex;gap:12px;align-items:center;justify-content:center;margin-top:22px}
+    .avatar{width:60px;height:60px;border-radius:50%;background:linear-gradient(135deg,#fff,rgba(255,255,255,0.6));display:flex;align-items:center;justify-content:center;font-weight:700;color:var(--accent);box-shadow:0 6px 14px rgba(0,0,0,0.08)}
+    footer{font-size:0.85rem;color:#666;margin-top:20px;text-align:center}
+    @media (max-width:720px){.card{padding:30px}}
+  </style>
+</head>
+<body>
+  <div class="card" role="region" aria-label="رسالة حب">
+    <div class="heart" aria-hidden="true">
+      <svg viewBox="0 0 24 24" fill="white" xmlns="http://www.w3.org/2000/svg"><path d="M12 21s-7-4.534-9.197-7.023C.853 11.966 3.24 6 7.5 6c2.026 0 3.402 1.01 4.5 2.197C13.598 7.01 14.974 6 17 6 21.26 6 23.647 11.966 21.197 13.977 19 16.466 12 21 12 21z"/></svg>
+    </div>
+    <h1>إلى حبيبي/حبيبتي</h1>
+    <p class="lead">كل يوم يمر أكتشف فيه أنك أكثر من حلم، أنت الهدية التي لم أكن أجرؤ أن أطلبها.</p>
+    <div class="message">
+      عيناك ملاذي، وابتسامتك صوت يدفئ أيامي. معك تعلمت معنى الصدق، ومعك أريد أن أشارك كل تفاصيل الحياة — الصغيرة والكبيرة. أحبك اليوم، وغدًا، وكل يوم بعده.
+    </div>
+    <div class="meta">
+      <div class="avatar">أنت</div>
+      <div>
+        <div style="font-weight:700">youssef</div>
+        <div style="font-size:0.9rem;color:#666"></div>
+      </div>
+    </div>
+    <footer>صُممت بمحبة ♥ — يمكنك تعديل النص أو الألوان بحرية</footer>
+  </div>
+</body>
+</html>
